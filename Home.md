@@ -14,7 +14,8 @@ The user manual describes both the theoretical framework of GIPS and its softwar
 # Donwload #
 
   * [GIPS software package (binary)](https://raw.githubusercontent.com/synergy-zju/gips/master/GIPS_jar.zip)           Require JAVA 1.7 on Linux.
-  * [GIPS software package (source)](https://github.com/synergy-zju/gips/source_code.zip)        Require JAVA 1.7 on Linux.
+  * [GIPS software package (source)](https://raw.githubusercontent.com/synergy-zju/gips/master/source_code.zip)        Require JAVA 1.7 on Linux.
+  * [GIPS Manual](https://raw.githubusercontent.com/synergy-zju/gips/master/GIPS_User_Manual.pdf)
   * [GIPS Manual](https://raw.githubusercontent.com/synergy-zju/gips/master/GIPS_User_Manual.pdf)
 
 # Command Options #
