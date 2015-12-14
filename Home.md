@@ -4,10 +4,10 @@ The advent of next-generation sequencing enabled fast and cost-effective genotyp
 
 Gene identification via phenotype sequencing (GIPS) computes four measurements of the effectiveness of a study protocol that identifies Mendelian phenotype-associated genes through sequencing several unrelated individuals/mutants of the exact same phenotype. These four measurements can help iterative optimization of the study protocol. GIPS computes,
 
-1). The chance of reporting the true phenotype-associated gene.
-2). The expected number of random genes that may be reported.
-3). The significance of each candidate gene’s association with the phenotype.
-4). The significance of violating the Mendelian assumption if no gene is reported or if all candidate genes have failed validation.
+1) The chance of reporting the true phenotype-associated gene.
+2) The expected number of random genes that may be reported.
+3) The significance of each candidate gene’s association with the phenotype.
+4) The significance of violating the Mendelian assumption if no gene is reported or if all candidate genes have failed validation.
 
 The user manual describes both the theoretical framework of GIPS and its software usage.
 
@@ -51,7 +51,6 @@ Sample specific section:
     SPECIFY_HETERO_VDS, SPECIFY_BVF
 
 # Author #
-
-Zhongxu Zhu , Han Hu, Chuanzao Mao, Xin Chen (xinchen#zju.edu.cn) and Weitao Wang(wwtwin#zju.edu.cn)
+Weitao Wang(wwtwin#zju.edu.cn) and Xin Chen (xinchen#zju.edu.cn)
 
 If you have any question or suggestion, feel free to contact us.
